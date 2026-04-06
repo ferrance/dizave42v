@@ -5,6 +5,115 @@
   "lighting": {
       "extends": "qmk_rgblight"
   },
+
+  "customKeycodes": [
+    {
+      "name": "Paragraph symbol",
+      "title": "Paragraph symbol",
+      "shortName": "¶"
+    },
+    {
+      "name": "Section symbol",
+      "title": "Section symbol",
+      "shortName": "§"
+    },
+    {
+      "name": "Screen cap",
+      "title": "Activiates screen capture",
+      "shortName": "SCap"
+    },
+    {
+      "name": "Word Left",
+      "title": "Goes one word to the left",
+      "shortName": "Wleft"
+    },
+    {
+      "name": "Word Right",
+      "title": "Goes one word to the right",
+      "shortName": "WRt"
+    },
+    {
+      "name": "Bkspc Word",
+      "title": "Backspaces an entire word",
+      "shortName": "WBspc"
+    },
+    {
+      "name": "Del word",
+      "title": "Deletes an entire word to the right",
+      "shortName": "WDel"
+    },
+    {
+      "name": "NMSC",
+      "title": "New Mexico Supreme Court",
+      "shortName": "NMSC"
+    },
+
+    {
+      "name": "NMCA",
+      "title": "New Mexico Court of Appeals",
+      "shortName": "NMCA"
+    },
+    {
+      "name": "N.M.",
+      "title": "New Mexico",
+      "shortName": "N.M."
+    },
+    {
+      "name": "NMSA",
+      "title": "New Mexico Statutes Annotated",
+      "shortName": "NMSA"
+    },
+    {
+      "name": "NMRA",
+      "title": "New Mexico Rules Annotated",
+      "shortName": "NMRA"
+    },
+    {
+      "name": "[RP]",
+      "title": "Cite to record proper",
+      "shortName": "RP"
+    },
+    {
+      "name": "[BIC]",
+      "title": "Cite to brief in chief",
+      "shortName": "BIC"
+    },
+    {
+      "name": "[AB]",
+      "title": "Cite to answer brief",
+      "shortName": "AB"
+    },
+    {
+      "name": "Close Window",
+      "title": "Closes the current window",
+      "shortName": "CLS"
+    },
+    {
+      "name": "F.3d",
+      "title": "Third federal reporter",
+      "shortName": "F3d"
+    },
+    {
+      "name": "F.2d",
+      "title": "Second federal reporter",
+      "shortName": "F2d"
+    },
+    {
+      "name": "P.3d",
+      "title": "Third pacific reporter",
+      "shortName": "P3d"
+    },
+    {
+      "name": "P.2d",
+      "title": "Second pacific reporter",
+      "shortName": "P2d"
+    }
+
+
+  
+  ],
+
+
   "matrix": { "rows": 8, "cols": 6 },
   "layouts": {
       "keymap": [
